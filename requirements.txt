@@ -1,6 +1,6 @@
 
 # Web API framework
-fastapi[standard-no-fastapi-cloud-cli]==0.165.0
+fastapi[standard-no-fastapi-cloud-cli]==0.165.2
 
 # PostgreSQL driver
 psycopg[binary]==3.3.9
